@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Alternativa
 
-## Getting Started
+Plataforma Next.js + Supabase para espacios privados con pagos manuales.
 
-First, run the development server:
+## Inicio local
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. Copia `.env.example` a `.env.local` y configura las variables de Supabase.
+2. Ejecuta `npm install`.
+3. Aplica `supabase/migrations/20261226000000_initial_schema.sql` en Supabase.
+4. Crea el primer superadmin con SQL:
+   ```sql
+   update public.profiles set role = 'superadmin' where id = 'UUID_DEL_USUARIO';
+   ```
+5. Ejecuta `npm run dev`.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Seguridad
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- RLS activo en todas las tablas.
+- Las solicitudes y cambios de membresía solo se realizan mediante funciones SQL.
+- Los archivos privados requieren `has_access` y enlaces firmados de 5 minutos.
+- La clave secret solo se usa en servidor y nunca se expone al navegador.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# tg-alternativa

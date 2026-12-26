@@ -1,0 +1,121 @@
+metadata:
+  generated: "2026-12-26"
+  source_spec: "PROMPT.md"
+  target_plan: "plan.md"
+summary:
+  total_requirements: 15
+  covered_requirements: 15
+  missing_requirements: 0
+  coverage_percentage: 100.0
+requirements:
+  - req_id: "REQ-001"
+    req_description: "Plataforma base y despliegue"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-1, Phase-8"
+      phase_name: "Base reproducible y despliegue"
+      items: [{ item_id: "1.1", description: "Auditoría/configuración reproducible" }, { item_id: "1.2", description: "Scripts, documentación y APIs instaladas" }, { item_id: "8.2", description: "Despliegue documentado" }]
+  - req_id: "REQ-002"
+    req_description: "Autenticación de usuario"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2"
+      phase_name: "Fundamentos de datos, autenticación y seguridad"
+      items: [{ item_id: "2.4", description: "Completar autenticación" }]
+  - req_id: "REQ-003"
+    req_description: "Roles y permisos de rutas"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-3, Phase-8"
+      phase_name: "Seguridad, administración y pruebas"
+      items: [{ item_id: "2.1", description: "Proteger roles en SQL" }, { item_id: "2.4", description: "Proteger rutas/acciones" }, { item_id: "3.1", description: "Acciones administrativas autorizadas" }]
+  - req_id: "REQ-004"
+    req_description: "Modelo de datos"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2"
+      phase_name: "Fundamentos de datos, autenticación y seguridad"
+      items: [{ item_id: "2.1", description: "Revisar modelo, constraints e índices" }]
+  - req_id: "REQ-005"
+    req_description: "RLS y aislamiento"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-8"
+      phase_name: "Seguridad y verificación integral"
+      items: [{ item_id: "2.1", description: "RLS seguro" }, { item_id: "2.2", description: "Políticas de Storage y funciones" }, { item_id: "2.3", description: "Pruebas negativas" }, { item_id: "8.1", description: "Verificación integral" }]
+  - req_id: "REQ-006"
+    req_description: "Storage protegido"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-4, Phase-6, Phase-8"
+      phase_name: "Storage seguro y operaciones de acceso"
+      items: [{ item_id: "2.2", description: "Políticas de buckets" }, { item_id: "4.2", description: "Carga validada" }, { item_id: "6.1", description: "Comprobantes" }, { item_id: "6.3", description: "URLs firmadas" }]
+  - req_id: "REQ-007"
+    req_description: "Administración de espacios"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-3"
+      phase_name: "Administración de espacios y dueños"
+      items: [{ item_id: "3.1", description: "Consultas y acciones de administración" }, { item_id: "3.2", description: "Panel y pruebas" }]
+  - req_id: "REQ-008"
+    req_description: "Gestión del dueño"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-4"
+      phase_name: "Herramientas del dueño"
+      items: [{ item_id: "4.1", description: "Consultas, esquemas y Server Actions" }, { item_id: "4.2", description: "Carga y publicación" }, { item_id: "4.3", description: "Planes y pantallas" }]
+  - req_id: "REQ-009"
+    req_description: "Catálogo público"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-5"
+      phase_name: "Espacios públicos y muestras"
+      items: [{ item_id: "5.1", description: "Consultas seguras y página de espacio" }, { item_id: "5.2", description: "Contenido gratuito/bloqueado y móvil" }]
+  - req_id: "REQ-010"
+    req_description: "Solicitud y revisión de pago"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-6, Phase-7"
+      phase_name: "Acceso y seguimiento"
+      items: [{ item_id: "6.1", description: "Solicitud y comprobante" }, { item_id: "6.2", description: "Revisión y revocación" }, { item_id: "7.1", description: "Seguimiento en cuenta" }]
+  - req_id: "REQ-011"
+    req_description: "Vigencia y renovaciones"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-6, Phase-7"
+      phase_name: "Reglas de vigencia"
+      items: [{ item_id: "2.2", description: "Funciones/transiciones" }, { item_id: "6.3", description: "Expiración y URL firmada" }, { item_id: "7.1", description: "Estado derivado" }, { item_id: "7.2", description: "Formato de fecha" }]
+  - req_id: "REQ-012"
+    req_description: "Mi cuenta"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-7"
+      phase_name: "Mi cuenta y seguimiento"
+      items: [{ item_id: "7.1", description: "Consulta y presentación de membresías" }]
+  - req_id: "REQ-013"
+    req_description: "Español, responsive, Bs y zona La Paz"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-1, Phase-5, Phase-7, Phase-8"
+      phase_name: "Experiencia local"
+      items: [{ item_id: "1.2", description: "Documentación/configuración local" }, { item_id: "5.2", description: "Diseño mobile-first" }, { item_id: "7.2", description: "Formatos" }]
+  - req_id: "REQ-014"
+    req_description: "Política y moderación del contenido"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-4, Phase-8"
+      phase_name: "Publicación responsable"
+      items: [{ item_id: "4.2", description: "Política del flujo de publicación" }, { item_id: "8.1", description: "Verificación de cumplimiento" }]
+  - req_id: "REQ-015"
+    req_description: "Verificación integral"
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-1, Phase-2, Phase-8"
+      phase_name: "Validación y entrega"
+      items: [{ item_id: "1.2", description: "Scripts de validación" }, { item_id: "2.3", description: "Pruebas de RLS" }, { item_id: "8.1", description: "Build, pruebas y seguridad" }, { item_id: "8.2", description: "Despliegue" }]
+missing_requirements: []
+orphan_plan_items: []
+validation:
+  passed: true
+  errors: []
+  warnings: ["REQ-014 precisa definir el mecanismo concreto de moderación durante Fase 4; no se asume una integración externa."]
